@@ -1,0 +1,11 @@
+# Visual Studio
+.vs/
+v17/
+FileContentIndex/
+*.suo
+*.user
+*.db
+*.json
+*.config
+*.db-shm
+*.db-wal
